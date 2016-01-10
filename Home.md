@@ -4,7 +4,7 @@
 2. [JDK 7.0 or later](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 3. [Ant](http://ant.apache.org)
 
-Instructions on how to install Ant on a variety of operating systems are detailed [in the ant manual](http://ant.apache.org/manual/install.html#installing) but the basic steps are to:
+Instructions on how to install Ant on a variety of operating systems are detailed [in the ant manual](http://ant.apache.org/manual/install.html#installing) but the basic steps are:
 
 1. download the binary distribution of Ant (on Linux it should be available via the package manager)
 2. unpack it somewhere (and keep track of its location!). On Linux this might be /opt/ant or /usr/local/ant or /usr/share/ant, on Windows it is wherever you decide to install it. For the purposes of this example we suggest a location like `C:\tools\ant`
