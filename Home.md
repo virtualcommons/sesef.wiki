@@ -1,7 +1,7 @@
 ### Requirements
 
 1. [Maven](http://maven.apache.org)
-2. [JDK 7.0 or later](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
+2. [JDK 8.0 or later](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 3. [Ant](http://ant.apache.org)
 
 Instructions on how to install Ant on a variety of operating systems are detailed [in the ant manual](http://ant.apache.org/manual/install.html#installing) but the basic steps are:
@@ -22,4 +22,4 @@ Clients and Facilitators make Requests to the Server, and informational data sen
 
 The Server is a command-line application, whereas the Clients and Facilitators are graphical applications that are typically delivered across the network using Java WebStart and configured to connect to the Server. They can also be deployed via a shared network drive though we recommend copying jars to the local machine before running them.
 
-NOTE: Due to the recent security issues with Java WebStart, extra steps must be taken to get Java WebStart applications to deploy and install properly. You can either sign your generated jars with a code signing certificate or [add a site exception](http://docs.oracle.com/javase/7/docs/technotes/guides/jweb/security/exception_site_list.html) to each client machine where you will be running your experiments.
+NOTE: Due to the recent security issues with Java WebStart, extra steps must be taken to get Java WebStart applications to deploy and install properly. You can either sign your generated jars with a code signing certificate or [add a site exception](http://docs.oracle.com/javase/8/docs/technotes/guides/deploy/exception_site_list.html) to each client machine where you will be running your experiments.
